@@ -33,6 +33,14 @@ Code signing / notarization is not required for development builds.
 ./build/helix --headless --api --port 7420   # no window (CI)
 ```
 
+### Docs screenshots
+
+```bash
+./build/Helix.app/Contents/MacOS/Helix --dump-screenshots ../docs/public/screenshots
+# or on Linux:
+./build/helix --dump-screenshots ../docs/public/screenshots
+```
+
 ## Platform notes
 
 | Platform | Output | Notes |
