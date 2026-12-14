@@ -1,6 +1,6 @@
 # Screens
 
-Helix ships four first-class screens. Navigation is always available from the top bar (GUI) or via `POST /api/navigate` / `goto_*` actions (API).
+Helix ships four first-class screens in the desktop window. Navigation is available from the top bar, or via the optional automation port (`POST /api/navigate` / `goto_*`) used by Gherkin e2e.
 
 ## Timer
 

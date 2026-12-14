@@ -1,6 +1,6 @@
 # Install
 
-## Build from source
+## Build the desktop app
 
 Requires CMake ≥ 3.16 and a C++17 compiler.
 
@@ -9,23 +9,34 @@ git clone https://github.com/Tmp-Feature-Factory/core.git
 cd core
 cmake -S . -B build -DHELIX_BUILD_GUI=ON -DHELIX_BUILD_TESTS=ON
 cmake --build build -j
-./build/helix
 ```
 
-### Headless / CI mode
+### Run
 
 ```bash
-cmake -S . -B build -DHELIX_BUILD_GUI=OFF
-cmake --build build -j
-./build/helix --headless --port 7420
+# macOS (unsigned .app)
+open build/Helix.app
+
+# Linux
+./build/helix
+
+# Windows
+build\Release\Helix.exe
+```
+
+Code signing / notarization is not required for development builds.
+
+### Automation mode (for e2e)
+
+```bash
+./build/helix --api --port 7420              # desktop window + port
+./build/helix --headless --api --port 7420   # no window (CI)
 ```
 
 ## Platform notes
 
-| Platform | GUI | Notes |
-|----------|-----|-------|
-| macOS | ImGui + GLFW + OpenGL | AppleClang works out of the box |
-| Windows | ImGui + GLFW + OpenGL | MSVC or clang-cl; Winsock for the API |
-| Linux | ImGui + GLFW + OpenGL | Needs `libgl`, X11 cursor/randr/xi packages |
-
-CI uploads desktop binaries as workflow artifacts for each OS.
+| Platform | Output | Notes |
+|----------|--------|-------|
+| macOS | `Helix.app` | Unsigned app bundle |
+| Windows | `Helix.exe` | Native Win32/OpenGL window |
+| Linux | `helix` | `.desktop` + icon installed with `cmake --install` |

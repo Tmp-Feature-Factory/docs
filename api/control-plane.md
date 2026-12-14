@@ -1,6 +1,8 @@
-# Control plane
+# Desktop automation port
 
-Helix listens on `http://127.0.0.1:7420` by default (override with `--port`).
+Helix is a desktop app. For automated UI tests it can also listen on `http://127.0.0.1:7420` when started with `--api`.
+
+That port drives the **same screens** as the native window (Timer, Sessions, Settings, About).
 
 ## Endpoints
 
@@ -12,7 +14,7 @@ Helix listens on `http://127.0.0.1:7420` by default (override with `--port`).
 
 ### `GET /api/state`
 
-Full JSON snapshot: current screen, timer, settings, sessions, `lastAction`.
+Full JSON snapshot: current screen, timer, settings, sessions.
 
 ### `GET /api/screens`
 
@@ -37,5 +39,3 @@ Advance the timer without waiting on wall clocks (used by e2e):
 ```json
 { "seconds": 60 }
 ```
-
-All mutating endpoints return the updated `/api/state` body.

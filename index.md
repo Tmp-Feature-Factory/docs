@@ -4,22 +4,22 @@ layout: home
 hero:
   name: Helix
   text: Focus timer for deep work
-  tagline: A cross-platform desktop app (macOS, Windows, Linux) with native screens, unit tests, and an automation API — built as a production-shaped playground for Feature Factory.
+  tagline: A native desktop app for macOS, Windows, and Linux — Timer, Sessions, Settings, and About screens in one unsigned package you can build from source.
   actions:
     - theme: brand
       text: Read the guide
       link: /guide/introduction
     - theme: alt
-      text: View on GitHub
+      text: View source
       link: https://github.com/Tmp-Feature-Factory/core
 
 features:
-  - title: Four real screens
-    details: Timer, Sessions, Settings, and About — the same surfaces covered by the e2e suite in the tests repo.
-  - title: Native desktop shell
-    details: C++17 + ImGui + GLFW builds on macOS, Windows, and Linux with GitHub Actions artifacts.
-  - title: Automation-ready
-    details: Headless HTTP control plane mirrors every UI action so CI can drive the product without a display.
-  - title: Documented end-to-end
-    details: This VitePress JAMstack site publishes from CI to GitHub Pages on every main push.
+  - title: Native desktop window
+    details: C++17 + ImGui + GLFW. Real app bundles on macOS, executables on Windows and Linux — not a web wrapper.
+  - title: Four product screens
+    details: Timer, Sessions, Settings, and About — covered by Gherkin e2e in the tests repository.
+  - title: Optional automation port
+    details: The same screen controller the window uses can be driven locally for desktop UI tests.
+  - title: Documented
+    details: This VitePress site ships install, screen, and API reference for Helix.
 ---

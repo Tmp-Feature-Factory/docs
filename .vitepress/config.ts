@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Helix Docs',
-  description: 'Cross-platform focus timer — product docs for Helix Core',
+  description: 'Native desktop focus timer — product docs for Helix',
   base: '/docs/',
   cleanUrls: true,
   lastUpdated: true,
