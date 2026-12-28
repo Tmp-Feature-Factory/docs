@@ -30,6 +30,7 @@ export default defineConfig({
             { text: 'Introduction', link: '/guide/introduction' },
             { text: 'Install', link: '/guide/install' },
             { text: 'Screens', link: '/guide/screens' },
+            { text: 'Saved data', link: '/guide/saved-data' },
             { text: 'Themes', link: '/guide/themes' },
             { text: 'Workflow', link: '/guide/workflow' },
           ],

@@ -12,7 +12,7 @@ Primary workspace. Shows the countdown, current phase (`idle` / `focus` / `break
 |--------|--------|
 | `start` | Begin a focus block |
 | `pause` / `resume` | Pause or continue |
-| `skip` | End early and record partial session |
+| `skip` | End early. A focus block is recorded as not completed, and its partial time counts in the total |
 | `reset` | Return to idle |
 | `start_break` | Begin short or long break |
 
@@ -22,7 +22,9 @@ While a focus block is live, the chronograph shows **FOCUS LOCK** with Pause / S
 
 ## Sessions
 
-Chronological history of focus blocks with total focus time. `clear` wipes the in-memory history.
+History of focus blocks, newest first, with total focus time. A green dot marks a completed block and a red dot a skipped one.
+
+The history is saved after every block and restored at the next launch. `clear` also clears the saved history; see [Saved data](/guide/saved-data) for backup files.
 
 ![Helix Sessions screen with session log](/screenshots/sessions.png)
 
@@ -34,6 +36,8 @@ Chronological history of focus blocks with total focus time. `clear` wipes the i
 | Focus length | `focus_plus`, `focus_minus` |
 | Break length | `break_plus`, `break_minus` |
 | Sound | `toggle_sound` |
+
+Changes are saved at once and restored at the next launch.
 
 Themes appear in the UI as **Plasma** / **Cryo** / **Ion** (see [Themes](/guide/themes)).
 

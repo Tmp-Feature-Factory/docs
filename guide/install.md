@@ -30,7 +30,8 @@ Code signing / notarization is not required for development builds.
 
 ```bash
 ./build/helix --api --port 7420              # desktop window + port
-./build/helix --headless --api --port 7420   # no window (CI)
+./build/helix --headless --api --port 7420   # no window (CI), saves nothing
+./build/helix --headless --api --data-dir /tmp/helix-test   # saves to this folder
 ```
 
 ### Docs screenshots
